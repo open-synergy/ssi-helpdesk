@@ -24,7 +24,7 @@ msgid "Data Requirement Status"
 msgstr ""
 
 #. module: ssi_helpdesk_data_requirement
-#: model:ir.model.fields,field_description:ssi_helpdesk_data_requirement.field_helpdesk_ticket__data_requirement_ids
+#: model:ir.model.fields,field_description:ssi_helpdesk_data_requirement.field_helpdesk_ticket__data_requirement_document_ids
 #: model:ir.model.fields,field_description:ssi_helpdesk_data_requirement.field_helpdesk_type__data_requirement_ids
 #: model_terms:ir.ui.view,arch_db:ssi_helpdesk_data_requirement.helpdesk_type_view_form
 msgid "Data Requirements"
