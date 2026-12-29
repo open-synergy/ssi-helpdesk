@@ -912,6 +912,14 @@ msgid ""
 msgstr ""
 
 #. module: ssi_helpdesk
+#: model:ir.model.fields,help:ssi_helpdesk.field_helpdesk_communication__note
+#: model:ir.model.fields,help:ssi_helpdesk.field_helpdesk_ticket__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_helpdesk
 #: model:ir.model.fields,field_description:ssi_helpdesk.field_helpdesk_communication__global_tag_ids
 #: model:ir.model.fields,field_description:ssi_helpdesk.field_helpdesk_ticket__global_tag_ids
 msgid "Global Tags"
@@ -1605,6 +1613,17 @@ msgid ""
 msgstr ""
 
 #. module: ssi_helpdesk
+#: model:ir.model.fields,help:ssi_helpdesk.field_helpdesk_communication__company_partner_id
+#: model:ir.model.fields,help:ssi_helpdesk.field_helpdesk_ticket__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_helpdesk
 #: model:ir.model.fields,field_description:ssi_helpdesk.field_helpdesk_communication__policy_template_id
 #: model:ir.model.fields,field_description:ssi_helpdesk.field_helpdesk_ticket__policy_template_id
 msgid "Policy Template"
@@ -2176,4 +2195,16 @@ msgstr ""
 msgid ""
 "What the company is waiting for from the contact after its latest message. "
 "It is emptied when the contact replies."
+msgstr ""
+
+#. module: ssi_helpdesk
+#: model:ir.model.fields,help:ssi_helpdesk.field_helpdesk_communication__state
+#: model:ir.model.fields,help:ssi_helpdesk.field_helpdesk_ticket__finishing_communication_state
+#: model:ir.model.fields,help:ssi_helpdesk.field_helpdesk_ticket__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
